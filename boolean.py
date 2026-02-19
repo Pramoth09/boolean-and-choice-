@@ -1,0 +1,1 @@
+print("Boolean and choice types in Python")
